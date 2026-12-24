@@ -2,7 +2,7 @@
 title: "Transaction Status Voting Proposal"
 date: 2024-12-31T20:00:00-05:00
 state_transition_diagram: "https://excalidraw.com/#json=oz2RSuqym48A08QRlUlN6,khbUiOf7EYXFRwdOcKsYzw"
-voting_diagram: "https://excalidraw.com/#json=AjeXqF7CbAxiFKVsDLORX,mUTJZx-lIvVE0o0SNwLBxQ"
+voting_diagram: "https://excalidraw.com/#json=czGWUPb3WhDFp1NKRYc0r,XECmne6UApRlOoQbPvRxtA"
 ---
 
 We all have errors.  What is your nominal error rate?  Does that include customer errors or just internal errors?  Is everyone on the same page about that?
